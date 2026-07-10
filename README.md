@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🧠 Claude Prompt Engineering Mastery
+# Claude Prompt Engineering Mastery
 ### The Vibe Coder's Cheat Sheet
 
 *A comprehensive guide to prompt engineering for AI-assisted development*
