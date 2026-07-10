@@ -66,7 +66,7 @@
 > **Vibe Coding** — *coined by Andrej Karpathy, early 2025*
 > Describe your intent in natural language. Let AI handle the implementation. Ship faster.
 
-Vibe Coding represents a paradigm shift in software development where developers leverage Large Language Models (LLMs) as collaborative partners rather than mere tools. The workflow is simple: describe the destination, not the directions — and iterate through conversation, not compilation.
+Vibe Coding represents a paradigm shift in software development where developers leverage Large Language Models (LLMs) as collaborative partners rather than mere tools. The workflow is simple: describe the destination, not the directions and iterate through conversation, not compilation.
 
 **The Vibe Coding Spectrum**
 
