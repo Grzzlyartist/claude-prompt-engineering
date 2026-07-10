@@ -1,11 +1,13 @@
 <div align="center">
 
-# Claude Prompt Engineering Mastery
+#  Claude Prompt Engineering Mastery
 ### The Vibe Coder's Cheat Sheet
 
 *A comprehensive guide to prompt engineering for AI-assisted development*
 
-[![Claude](https://img.shields.io/badge/Claude-3.5%20Sonnet-orange?style=flat-square&logo=anthropic)](https://anthropic.com)
+[![Claude 3.5 Sonnet](https://img.shields.io/badge/Claude-3.5%20Sonnet-orange?style=flat-square&logo=anthropic)](https://anthropic.com)
+[![Claude Sonnet 4](https://img.shields.io/badge/Claude-Sonnet%204-darkorange?style=flat-square&logo=anthropic)](https://anthropic.com)
+[![Claude Sonnet 4.5](https://img.shields.io/badge/Claude-Sonnet%204.5-red?style=flat-square&logo=anthropic)](https://anthropic.com)
 [![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](LICENSE)
 [![Last Updated](https://img.shields.io/badge/Updated-July%202026-green?style=flat-square)]()
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
@@ -1479,4 +1481,3 @@ Claude's 200K context window, strong reasoning, and top-tier code quality make i
 *"The best way to predict the future is to prompt it." 🚀*
 
 </div>
-# claude-prompt-engineering
