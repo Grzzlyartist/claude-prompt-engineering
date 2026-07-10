@@ -26,21 +26,21 @@
 - [2 · Getting Started](#2-getting-started) — Access options, Claude vs competitors, setup tips
 
 **Core Techniques**
-- [3.1 · Role Assignment 🎭](#31-role-assignment-) — Prime Claude for specific domains
-- [3.2 · Chain of Thought 🔗](#32-chain-of-thought-cot-) — Force explicit reasoning steps
-- [3.3 · Few-Shot Prompting 📚](#33-few-shot-prompting-) — Teach by example
-- [3.4 · XML Tagging 📋](#34-xml-tagging-for-structure-) — Structured prompt boundaries
-- [3.5 · Laddering Complexity 🪜](#35-laddering-complexity-) — Beginner to expert in one prompt
-- [3.6 · Constraint Magic ✨](#36-constraint-magic-) — Restrictions that unlock creativity
-- [3.7 · Persona Splitting 🎪](#37-persona-splitting-) — Multi-expert simultaneous review
-- [3.8 · Negative Prompting 🚫](#38-negative-prompting-) — Tell Claude what NOT to do
-- [3.9 · Uncertainty Signaling ⚠️](#39-uncertainty-signaling-️) — Confidence scoring to reduce hallucination
-- [3.10 · Iterative Refinement 🔄](#310-iterative-refinement-) — Self-critique loops
-- [3.11 · Data Transformation 📊](#311-data-transformation-templates-) — Structured ETL prompts
-- [3.12 · Emotional Bridging 🌉](#312-emotional-bridging-) — Handling charged requests
-- [3.13 · Meta-Prompting 🔍](#313-meta-prompting-) — Ask Claude to improve your prompts
-- [3.14 · Time Pressure ⏰](#314-time-pressure-️) — Prioritized, action-oriented output
-- [3.15 · Debate Mode ⚔️](#315-debate-mode-️) — Surface hidden trade-offs
+- [3.1 · Role Assignment ](#31-role-assignment-) — Prime Claude for specific domains
+- [3.2 · Chain of Thought ](#32-chain-of-thought-cot-) — Force explicit reasoning steps
+- [3.3 · Few-Shot Prompting ](#33-few-shot-prompting-) — Teach by example
+- [3.4 · XML Tagging ](#34-xml-tagging-for-structure-) — Structured prompt boundaries
+- [3.5 · Laddering Complexity ](#35-laddering-complexity-) — Beginner to expert in one prompt
+- [3.6 · Constraint Magic ](#36-constraint-magic-) — Restrictions that unlock creativity
+- [3.7 · Persona Splitting ](#37-persona-splitting-) — Multi-expert simultaneous review
+- [3.8 · Negative Prompting ](#38-negative-prompting-) — Tell Claude what NOT to do
+- [3.9 · Uncertainty Signaling ](#39-uncertainty-signaling-️) — Confidence scoring to reduce hallucination
+- [3.10 · Iterative Refinement ](#310-iterative-refinement-) — Self-critique loops
+- [3.11 · Data Transformation ](#311-data-transformation-templates-) — Structured ETL prompts
+- [3.12 · Emotional Bridging ](#312-emotional-bridging-) — Handling charged requests
+- [3.13 · Meta-Prompting ](#313-meta-prompting-) — Ask Claude to improve your prompts
+- [3.14 · Time Pressure ](#314-time-pressure-️) — Prioritized, action-oriented output
+- [3.15 · Debate Mode ](#315-debate-mode-️) — Surface hidden trade-offs
 
 **Developer Patterns**
 - [4 · Developer-Specific Patterns](#4-developer-specific-patterns) — Pipelines, debugging, architecture, docs, review
@@ -61,7 +61,7 @@
 
 ## 1. Introduction
 
-### 1.1 What is Vibe Coding? 🎵
+### 1.1 What is Vibe Coding?
 
 > **Vibe Coding** — *coined by Andrej Karpathy, early 2025*
 > Describe your intent in natural language. Let AI handle the implementation. Ship faster.
